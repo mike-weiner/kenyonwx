@@ -43,7 +43,7 @@ ssh:
 accessories:
   memcached:
     # Docker Hardened Image (dhi.io/memcached), authenticated with Docker Hub credentials
-    image: memcached:1.6.45-alpine3.24
+    image: memcached:1.6.46-alpine3.24
     registry:
       server: dhi.io
       username:
